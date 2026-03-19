@@ -1,0 +1,1 @@
+setclipboard(game:HttpGet('https://api.jnkie.com/api/v1/luascripts/public/2e59b5625eea704285cbd2b971760b510a029437a2bc3c75ac5b4ffcc6751115/download'))()
